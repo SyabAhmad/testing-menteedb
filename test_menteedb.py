@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Comprehensive test suite for menteedb 0.1.0
+Comprehensive test suite for menteedb 0.2.0
 Tests all major features and query modes
 """
 
@@ -277,7 +277,7 @@ def test_storage_verification(db):
 def main():
     """Run all tests"""
     print("\n" + "="*60)
-    print("MENTEEDB 0.1.0 - COMPREHENSIVE TEST SUITE")
+    print("MENTEEDB 0.2.0 - COMPREHENSIVE TEST SUITE")
     print("="*60)
     
     try:

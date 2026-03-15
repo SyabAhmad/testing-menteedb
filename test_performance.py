@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Performance and behavior tests for menteedb 0.1.0
+Performance and behavior tests for menteedb 0.2.0
 """
 
 import json
@@ -211,7 +211,7 @@ def test_field_types():
 
 def main():
     print("\n" + "="*60)
-    print("MENTEEDB 0.1.0 - ADDITIONAL TESTS")
+    print("MENTEEDB 0.2.0 - ADDITIONAL TESTS")
     print("="*60)
     
     try:
