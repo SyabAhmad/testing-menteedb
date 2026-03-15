@@ -1,0 +1,10 @@
+{
+  "table_name": "test_table",
+  "fields": {
+    "content": "str",
+    "metadata": "str"
+  },
+  "vector_field": "content",
+  "embedding_dim": 384,
+  "version": 1
+}
